@@ -137,3 +137,10 @@ async function remove(req, res) {
         return res.status(500).json({message: error.message});
     }
 }
+
+module.exports = {
+    getAll,
+    create,
+    update,
+    remove
+};
